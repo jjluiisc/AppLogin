@@ -1,0 +1,44 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Compilacion
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.dll
+*.pdb
+*.cache
+*.ilk
+*.log
+
+# Paquetes NuGet (se restauran al abrir el proyecto)
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# Salidas de Android
+*.apk
+*.aab
+*.ap_
+*.apks
+*.dex
+*.class
+
+# Firmas y almacenes de claves
+*.keystore
+*.jks
+*.p12
+*.pfx
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+Thumbs.db
+Desktop.ini

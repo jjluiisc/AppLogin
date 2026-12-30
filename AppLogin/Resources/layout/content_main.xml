@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    tools:showIn="@layout/activity_main">
+
+	<LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:background="#FFFFFF"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+		<TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="28dp"
+            android:gravity="center"
+            android:text="Login"
+            android:textColor="#111111"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+		<TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="User Name"
+            android:textColor="#B0B0B0"
+            android:textSize="14sp" />
+
+		<EditText
+            android:id="@+id/txtUsuario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:drawablePadding="10dp"
+            android:inputType="text"
+            android:padding="10dp" />
+
+		<TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Password"
+            android:textColor="#B0B0B0"
+            android:textSize="14sp" />
+
+		<EditText
+            android:id="@+id/txtPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="28dp"
+            android:drawablePadding="10dp"
+            android:inputType="textPassword"
+            android:padding="10dp" />
+
+		<Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="#111111"
+            android:text="Login"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF" />
+
+		<LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:orientation="horizontal">
+
+
+
+			<GridLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="28dp"
+				android:columnCount="2"
+				android:rowCount="3">
+
+				<!-- Fila 1: Sincronizacion a la derecha -->
+				<LinearLayout
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_columnSpan="2"
+					android:layout_columnWeight="1"
+					android:layout_gravity="fill_horizontal"
+					android:gravity="end"
+					android:orientation="horizontal"
+					android:paddingBottom="6dp">
+
+					<TextView
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Sincronizacion: "
+						android:textColor="#222222"
+						android:textSize="13sp" />
+
+					<TextView
+						android:id="@+id/lblSincronizacion"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="2026-11-14 20:18:12"
+						android:textColor="#222222"
+						android:textSize="13sp"
+						android:textStyle="bold"/>
+				</LinearLayout>
+
+				<!-- Fila 2: Compania a la izquierda, Terminal a la derecha -->
+				<LinearLayout
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_columnWeight="1"
+					android:gravity="start"
+					android:orientation="horizontal"
+					android:paddingBottom="4dp">
+
+					<TextView
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Compania: "
+						android:textColor="#222222"
+						android:textSize="13sp" />
+
+					<TextView
+						android:id="@+id/lblCompania"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="02"
+						android:textColor="#222222"
+						android:textSize="13sp"
+						android:textStyle="bold"/>
+				</LinearLayout>
+
+				<LinearLayout
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_columnWeight="1"
+					android:gravity="end"
+					android:orientation="horizontal"
+					android:paddingBottom="4dp">
+
+					<TextView
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Terminal: "
+						android:textColor="#222222"
+						android:textSize="13sp" />
+
+					<TextView
+						android:id="@+id/lblTerminal"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="terminal 1"
+						android:textColor="#222222"
+						android:textSize="13sp"
+						android:textStyle="bold"/>
+				</LinearLayout>
+
+				<!-- Fila 3: Version a la izquierda, Liberacion a la derecha -->
+				<LinearLayout
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_columnWeight="1"
+					android:gravity="start"
+					android:orientation="horizontal">
+
+					<TextView
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Versión: "
+						android:textColor="#222222"
+						android:textSize="13sp" />
+
+					<TextView
+						android:id="@+id/lblVersion"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="0.1.0"
+						android:textColor="#222222"
+						android:textSize="13sp"
+						android:textStyle="bold"/>
+				</LinearLayout>
+
+				<LinearLayout
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_columnWeight="1"
+					android:gravity="end"
+					android:orientation="horizontal">
+
+					<TextView
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Liberacion: "
+						android:textColor="#222222"
+						android:textSize="13sp" />
+
+					<TextView
+						android:id="@+id/lblLiberacion"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="2021-10-31"
+						android:textColor="#222222"
+						android:textSize="13sp"
+						android:textStyle="bold"/>
+				</LinearLayout>
+			</GridLayout>
+		</LinearLayout>
+	</LinearLayout>	
+		
+
+</RelativeLayout>
